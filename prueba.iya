@@ -1,0 +1,28 @@
+int main() {
+    float x = 5.6e2;
+    int y = 10;
+    double z = 3.14E-5;
+    char c = 'A';
+
+    // Pruebas de palabras reservadas
+    if (y < x) {
+        y += 2;
+    } else {
+        y = y - 1;
+    }
+
+    // Pruebas de operadores
+    y = y * 3;
+    x = x / 2.0;
+    z = z + 1.0E2;
+    x = x - 5;
+
+    // Identificadores válidos
+    valor1 = 100;
+    _abc123 = 50;
+
+    // Identificadores inválidos (deben marcar error)
+    1variable = 10;
+    var-nombre = 1;
+
+    /
